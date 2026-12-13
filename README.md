@@ -4,7 +4,7 @@
 </div>
 
 # About me
-### I am Marriah and I'm a final year MTech CSE student. <br>
+### I'm a final year MTech CSE student. <br>
 ☘️ I build python  projects including AI projects. <br>
 ☘️ Currently learning Java. <br>
 🍀 Looking to work for  development roles.<br>
