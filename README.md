@@ -1,4 +1,8 @@
 ## Hello I'm  Marriah 🎀
+<div align="center">
+  <img src="https://github.com/sheikhmarriah/sheikhmarriah/blob/main/Studio%20Ghibli.gif?raw=true"  width="600" alt="GIF" />
+</div>
+
 👩🏻‍💻 Computer Science \& Engineering student <br>
 ☘️ I build python  projects including AI projects.<br>
 🍀 Looking to work for  development roles.<br>
