@@ -1,14 +1,16 @@
-## Hello I'm  Marriah 🎀
+# Hello there 👩🏻‍💻
 <div align="center">
   <img src="https://github.com/sheikhmarriah/sheikhmarriah/blob/main/Studio%20Ghibli.gif?raw=true"  width="600" alt="GIF" />
 </div>
 
-👩🏻‍💻 Computer Science \& Engineering student <br>
-☘️ I build python  projects including AI projects.<br>
+# About me
+### I am Marriah and I'm a final year MTech CSE student. <br>
+☘️ I build python  projects including AI projects. <br>
+☘️ Currently learning Java. <br>
 🍀 Looking to work for  development roles.<br>
 📩 Contact me: sheikhmarriah@gmail.com <br>
 🌸 Portfolio: https://marriah-portfolio.netlify.app
-## Socials
+# Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/marriahsheikh) [![email](https://img.shields.io/badge/Email-pink?logo=gmail&logoColor=white)](mailto:sheikhmarriah@gmail.com) 
 
 ## Tech Stack
